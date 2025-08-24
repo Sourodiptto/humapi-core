@@ -1,0 +1,4 @@
+click
+requests
+websocket-client
+openai
